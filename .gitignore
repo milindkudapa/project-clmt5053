@@ -1,0 +1,33 @@
+# build / dev scaffolding (not part of the deliverable)
+scripts/
+.claude/
+
+# course prompts (not part of the deliverable)
+project.md
+guidelines.md
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+
+# jupyter
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# misc
+*.log
+*.tmp
